@@ -12,6 +12,7 @@
 - [x] Define product specification and technical architecture.
 - [x] Define module ownership and parallel-agent rules.
 - [x] Define implementation phases, slices, versions, and acceptance gates.
+- [x] Create the Version 1 epic and 15 slice issues with documentation links.
 - [ ] Merge the planning PR.
 - [ ] Start S01 implementation.
 
@@ -19,21 +20,21 @@
 
 | Slice | Target version | Status | Issue | Evidence |
 |---|---:|---|---|---|
-| S01 App bootstrap and first working browser | 0.1.0 | Planned | TBD | Not started |
-| S02 Navigation reliability | 0.1.1 | Planned | TBD | Not started |
-| S03 Drizzle + Expo SQLite persistence | 0.2.0 | Planned | TBD | Not started |
-| S04 Browser-engine profile contract and capability gate | 0.3.0 | Planned | TBD | Not started |
-| S05 Android isolated profile adapter | 0.3.1 | Planned | TBD | Not started |
-| S06 iOS persistent profile adapter | 0.3.2 | Planned | TBD | Not started |
-| S07 Profile manager and switching | 0.4.0 | Planned | TBD | Not started |
-| S08 Multi-tab browser | 0.5.0 | Planned | TBD | Not started |
-| S09 Per-profile tab restoration | 0.5.1 | Planned | TBD | Not started |
-| S10 Bookmarks and history | 0.6.0 | Planned | TBD | Not started |
-| S11 Profile settings and data lifecycle | 0.7.0 | Planned | TBD | Not started |
-| S12 Site permissions and privacy controls | 0.7.1 | Planned | TBD | Not started |
-| S13 RevenueCat Pro subscription | 0.8.0 | Planned | TBD | Not started |
-| S14 AdMob and consent | 0.9.0 | Planned | TBD | Not started |
-| S15 Release hardening and 1.0.0 candidate | 1.0.0 | Planned | TBD | Not started |
+| S01 App bootstrap and first working browser | 0.1.0 | Planned | [#2](https://github.com/avuny/browser/issues/2) | Not started |
+| S02 Navigation reliability | 0.1.1 | Planned | [#3](https://github.com/avuny/browser/issues/3) | Not started |
+| S03 Drizzle + Expo SQLite persistence | 0.2.0 | Planned | [#4](https://github.com/avuny/browser/issues/4) | Not started |
+| S04 Browser-engine profile contract and capability gate | 0.3.0 | Planned | [#5](https://github.com/avuny/browser/issues/5) | Not started |
+| S05 Android isolated profile adapter | 0.3.1 | Planned | [#6](https://github.com/avuny/browser/issues/6) | Not started |
+| S06 iOS persistent profile adapter | 0.3.2 | Planned | [#7](https://github.com/avuny/browser/issues/7) | Not started |
+| S07 Profile manager and switching | 0.4.0 | Planned | [#8](https://github.com/avuny/browser/issues/8) | Not started |
+| S08 Multi-tab browser | 0.5.0 | Planned | [#9](https://github.com/avuny/browser/issues/9) | Not started |
+| S09 Per-profile tab restoration | 0.5.1 | Planned | [#10](https://github.com/avuny/browser/issues/10) | Not started |
+| S10 Bookmarks and history | 0.6.0 | Planned | [#11](https://github.com/avuny/browser/issues/11) | Not started |
+| S11 Profile settings and data lifecycle | 0.7.0 | Planned | [#12](https://github.com/avuny/browser/issues/12) | Not started |
+| S12 Site permissions and privacy controls | 0.7.1 | Planned | [#13](https://github.com/avuny/browser/issues/13) | Not started |
+| S13 RevenueCat Pro subscription | 0.8.0 | Planned | [#14](https://github.com/avuny/browser/issues/14) | Not started |
+| S14 AdMob and consent | 0.9.0 | Planned | [#15](https://github.com/avuny/browser/issues/15) | Not started |
+| S15 Release hardening and 1.0.0 candidate | 1.0.0 | Planned | [#16](https://github.com/avuny/browser/issues/16) | Not started |
 
 ## Current risks and decisions
 
