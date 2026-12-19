@@ -13,6 +13,7 @@
 - [x] Define module ownership and parallel-agent rules.
 - [x] Define implementation phases, slices, versions, and acceptance gates.
 - [x] Create the Version 1 epic and 15 slice issues with documentation links.
+- [x] Open planning PR [#17](https://github.com/avuny/browser/pull/17).
 - [ ] Merge the planning PR.
 - [ ] Start S01 implementation.
 
